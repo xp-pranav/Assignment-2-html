@@ -23,4 +23,4 @@ Open `index.html` directly in any web browser.
 
 ## Output
 
-![Tom and Jerry Animation](./tom-and-jerry-output.gif)
+![Tom and Jerry Animation](tom-and-jerry-output.gif)
