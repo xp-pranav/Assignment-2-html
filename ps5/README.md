@@ -10,12 +10,13 @@ A CSS `@keyframes` animation where **Tom** and **Jerry** move horizontally acros
 - `#jerry` animates `right` from `5%` to `65%` over `3s` (`infinite alternate ease-in-out`).
 
 ## File Structure
-```text
 ps5/
-├── index.html                 # Character images and keyframe animation CSS
-├── tom-and-jerry-output.mp4   # Playable MP4 screen recording of the animation
-├── tom-and-jerry-output.mov   # Original QuickTime screen recording
-└── README.md                  # Problem statement documentation
+```text
+├── index.html                       # Character images and CSS keyframe animation
+├── ps5_tom-and-jerry-output.gif     # Animated GIF preview for README
+├── tom-and-jerry-output.mp4         # MP4 screen recording of the animation
+├── tom-and-jerry-output.mov         # Original QuickTime screen recording
+└── README.md                        # Problem statement documentation
 ```
 
 ## How to Run
