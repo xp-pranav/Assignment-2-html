@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Cards</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #2f2b2b;
+            padding: 30px;
+        }
+
+        #box {
+            width: 100%;
+            max-width: 1400px;
+            margin: auto;
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .box1 {
+            width: 350px;
+            min-height: 420px;
+            background-color: white;
+
+            text-align: center;
+            padding: 15px;
+            border-radius: 10px;
+
+            box-shadow: rgb(38, 57, 77) 0px 10px 20px -10px;
+        }
+
+        img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        h2 {
+            margin: 15px 0 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        button {
+            background-color: rgb(89, 156, 218);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: rgb(55, 120, 185);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .box1 {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="box">
+
+    <div class="box1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY4MMooHcCxCd-A9oRG9t2Ru8XgsFH-OA31wXrGGoivw&s=10">
+        <h2>Doctor Stranger 2</h2>
+        <p>Rating:- 4.9</p>
+        <button>Book Now</button>
+    </div>
+
+    <div class="box1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ACAmzwIcwnAL5rK5-qXtGDoZaZ2Of644qJAEnsuFEQ&s=10">
+        <h2>Bhoot bangla</h2>
+        <p>Rating:- 4.1</p>
+        <button>Book Now</button>
+    </div>
+
+    <div class="box1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsM3OjQR-x2Y3Jetwp7M130jDJVAK5blMqP5CCBIbINg&s=10">
+        <h2>Spidee-Man</h2>
+        <p>Rating:- 5</p>
+        <button>Book Now</button>
+    </div>
+
+    <div class="box1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYHyzc4-27bKfxcfH9tRXoRqnqBzc9wICe9JnvIYrpfg&s=10">
+        <h2>Jurassic World</h2>
+        <p>Rating:- 4.3</p>
+        <button>Book Now</button>
+    </div>
+
+    <div class="box1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOBtIlgdmO9b0by_qDz0wBPBIeVdHtxlgmK6ei0HU62A&s=10">
+        <h2>KGF 2</h2>
+        <p>Rating:- 4.5</p>
+        <button>Book Now</button>
+    </div>
+
+    <div class="box1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfyQprM7MGeetpqTPcRoYVKJt0YyAjvkm-nYetVpYU8A&s=10">
+        <h2>RRR</h2>
+        <p>Rating:- 4.9</p>
+        <button>Book Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>

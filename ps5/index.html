@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tom and Jerry</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            overflow: hidden;
+            background: lightblue;
+        }
+
+        .character {
+            position: absolute;
+            top: 30%;
+            width: 200px;
+        }
+
+        #tom {
+            left: 5%;
+            animation: tom 3s infinite alternate ease-in-out;
+        }
+
+        #jerry {
+            right: 5%;
+            animation: jerry 3s infinite alternate ease-in-out;
+        }
+
+        @keyframes tom {
+            from {
+                left: 5%;
+            }
+            to {
+                left: 65%;
+            }
+        }
+
+        @keyframes jerry {
+            from {
+                right: 5%;
+            }
+            to {
+                right: 65%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <img id="tom" class="character"
+    src="https://upload.wikimedia.org/wikipedia/en/f/f6/Tom_Tom_and_Jerry.png"
+    alt="Tom">
+
+    <img id="jerry" class="character"
+    src="https://upload.wikimedia.org/wikipedia/en/2/2f/Jerry_Mouse.png"
+    alt="Jerry">
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #000000;
+      color: #ffffff;
+    }
+
+    .hero {
+      background-color: #141414;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85));
+      min-height: 600px;
+      padding: 20px 40px 60px 40px;
+      border-bottom: 8px solid #222222;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      color: #e50914;
+      font-size: 32px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-decoration: none;
+    }
+
+    .nav-buttons {
+      display: flex;
+      align-items: center;
+    }
+
+    .lang-select {
+      background-color: #000000;
+      color: #ffffff;
+      border: 1px solid #888888;
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-right: 12px;
+      font-size: 14px;
+    }
+
+    .signin-btn {
+      background-color: #e50914;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 7px 16px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .signin-btn:hover {
+      background-color: #c11119;
+    }
+
+    .hero-content {
+      max-width: 750px;
+      margin: 110px auto 0 auto;
+      text-align: center;
+    }
+
+    .hero-content h1 {
+      font-size: 46px;
+      margin-bottom: 16px;
+    }
+
+    .hero-content h3 {
+      font-size: 22px;
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #dddddd;
+    }
+
+    .email-box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .email-box input {
+      width: 360px;
+      padding: 15px;
+      font-size: 16px;
+      background-color: rgba(20, 20, 20, 0.8);
+      border: 1px solid #777777;
+      border-radius: 4px;
+      color: #ffffff;
+      margin-right: 10px;
+    }
+
+    .start-btn {
+      background-color: #e50914;
+      color: #ffffff;
+      border: none;
+      padding: 15px 24px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .start-btn:hover {
+      background-color: #c11119;
+    }
+
+    .feature {
+      border-bottom: 8px solid #222222;
+      padding: 60px 40px;
+    }
+
+    .feature-container {
+      max-width: 1050px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .feature-text {
+      width: 50%;
+      padding-right: 20px;
+    }
+
+    .feature-text h2 {
+      font-size: 38px;
+      margin-bottom: 16px;
+    }
+
+    .feature-text p {
+      font-size: 20px;
+      color: #cccccc;
+      line-height: 1.5;
+    }
+
+    .feature-box {
+      width: 45%;
+      background-color: #181818;
+      border: 2px solid #333333;
+      border-radius: 8px;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .feature-box h4 {
+      color: #e50914;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .feature-box p {
+      color: #bbbbbb;
+      font-size: 15px;
+    }
+
+    .movie-cards {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 15px;
+    }
+
+    .card {
+      width: 30%;
+      height: 90px;
+      background-color: #2b2b2b;
+      border-radius: 4px;
+      padding-top: 35px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .faq {
+      padding: 60px 40px;
+      border-bottom: 8px solid #222222;
+      text-align: center;
+    }
+
+    .faq h2 {
+      font-size: 38px;
+      margin-bottom: 30px;
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      text-align: left;
+    }
+
+    .faq-item {
+      background-color: #2d2d2d;
+      padding: 20px;
+      margin-bottom: 10px;
+      font-size: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-item:hover {
+      background-color: #414141;
+    }
+
+    .footer {
+      padding: 50px 40px;
+      max-width: 1050px;
+      margin: 0 auto;
+      color: #999999;
+      font-size: 14px;
+    }
+
+    .footer p {
+      margin-bottom: 25px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 25px;
+    }
+
+    .footer-col {
+      width: 24%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .footer-col a {
+      color: #999999;
+      text-decoration: underline;
+      margin-bottom: 12px;
+    }
+
+    .footer-col a:hover {
+      color: #ffffff;
+    }

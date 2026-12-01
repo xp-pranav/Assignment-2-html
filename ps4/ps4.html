@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Footer</title>
+    
+</body>
+</html>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.footer {
+    display: grid;
+    grid-template-areas:
+    "logo links"
+    "bottom bottom";
+
+    grid-template-columns: 1fr 2fr;
+    background: #303fa8;
+    color: white;
+}
+
+.logo {
+    grid-area: logo;
+    background: darkblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    min-height: 180px;
+}
+
+.links {
+    grid-area: links;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 20px;
+    gap: 10px;
+}
+
+.links a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.bottom {
+    grid-area: bottom;
+    background: #222;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Responsive design */
+
+@media (max-width: 650px) {
+
+    .footer {
+        grid-template-areas:
+        "links"
+        "logo"
+        "bottom";
+
+        grid-template-columns: 1fr;
+    }
+
+    .links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="footer">
+
+<div class="logo">
+LOGO
+</div>
+
+<div class="links">
+
+<div>
+<h3>Shop</h3>
+<a href="#">Gift Cards</a>
+<a href="#">Sitemap</a>
+<a href="#">Etsy Blog</a>
+</div>
+
+<div>
+<h3>Sell</h3>
+<a href="#">Sell on Etsy</a>
+<a href="#">Teams</a>
+<a href="#">Forums</a>
+</div>
+
+<div>
+<h3>About</h3>
+<a href="#">About Us</a>
+<a href="#">Careers</a>
+<a href="#">Press</a>
+</div>
+
+<div>
+<h3>Help</h3>
+<a href="#">Help Centre</a>
+<a href="#">Privacy</a>
+<a href="#">Contact</a>
+</div>
+
+</div>
+
+<div class="bottom">
+<span>India | English | INR</span>
+<span>Copyright 2026 | Privacy | Terms</span>
+</div>
+
+</div>
+
+</body>
+</html>
