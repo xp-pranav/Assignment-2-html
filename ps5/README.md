@@ -22,8 +22,5 @@ ps5/
 Open `index.html` directly in any web browser.
 
 ## Output
-<video controls autoplay loop muted playsinline width="100%" preload="metadata">
-  <source src="./tom-and-jerry-output.mp4" type="video/mp4">
-  <source src="./tom-and-jerry-output.mov" type="video/quicktime">
-  Your browser does not support the video tag. Watch the recording: <a href="./tom-and-jerry-output.mov">tom-and-jerry-output.mov</a>
-</video>
+
+[▶ Watch Tom and Jerry Animation](./tom-and-jerry-output.mp4)
